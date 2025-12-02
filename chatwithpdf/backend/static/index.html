@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDF Chat Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" class="logo" alt="logo"/>
+      <h1>Chat with PDF</h1>
+    </header>
+
+    <main class="main">
+      <section class="upload">
+        <h2>Upload PDF</h2>
+        <input id="file-input" type="file" accept="application/pdf" multiple />
+        <button id="upload-btn">Upload and Process</button>
+        <div id="upload-status"></div>
+      </section>
+
+      <section class="chat">
+        <div id="chat-messages" class="chat-messages"></div>
+        <form id="chat-form" class="chat-form">
+          <input id="chat-input" autocomplete="off" placeholder="Type a message..." />
+          <button type="submit" class="send">Send</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/main.js"></script>
+</body>
+</html>
